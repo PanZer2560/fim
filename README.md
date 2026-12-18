@@ -7,7 +7,12 @@ py -m pip install pygbag pygame-ce
 ```
 
 Execute `build_web.bat` nesta pasta. O site gerado fica em `build\web`; publique
-o conteudo dessa pasta em um servidor estatico. Para testar localmente, rode:
+o conteudo dessa pasta em um servidor estatico. O workflow em
+`.github/workflows/pages.yml` compila e publica essa pasta no GitHub Pages.
+Nas configuracoes do repositorio, em **Settings > Pages > Build and deployment**,
+selecione **GitHub Actions** como fonte (em vez de publicar a pasta `docs`).
+
+Para testar localmente, rode:
 
 ```powershell
 py -m http.server 8000 --directory build\web
